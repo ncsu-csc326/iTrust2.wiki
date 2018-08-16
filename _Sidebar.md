@@ -16,3 +16,7 @@
      * [UC12 HCP Edit Demographics](uc12)
      * [UC13 View Access Logs](uc13)
      * [UC14 Alert Users by Email](uc14)
+     * [UC15 Emergency Health Records](uc15)
+     * [UC16 Personal Representatives](uc16)
+     * [UC17 Lab Procedures](uc17)
+     * [UC18 Vaccinations](uc18)

@@ -1,1 +1,0 @@
-# iTrust2 Architecture

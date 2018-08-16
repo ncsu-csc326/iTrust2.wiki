@@ -11,6 +11,8 @@ Demographic information is entered and/or edited [S1, S2, S3]. The user is prese
   * [S1] A patient may enter or edit their own demographic information.  Details about the data format for demographic information is in Section 4.6 [E1].
   * [S2] HCP must enter the MID of a patient and then enter or edit demographic information [E1].
   * [S3] An HCP may enter or edit their own demographic information according to the data format in Section 4.6 [E1]. 
+  * [S4] An ER may enter or edit their own demographic information according to the data format in Section 4.6 [E1]. 
+  * [S5] A Lab Tech may enter or edit their own demographic information according to the data format in Section 4.6 [E1]. 
 
 
 ## 4.4 Alternative Flows
@@ -20,8 +22,8 @@ Demographic information is entered and/or edited [S1, S2, S3]. The user is prese
 ## 4.5 Logging
 | Transaction Code | Verbose Description | Logged In MID | Secondary MID | Transaction Type | Patient Viewable |
 |------------------|---------------------|---------------|---------------|------------------|------------------|
-| 400 | Demographics viewed by user | HCP or Patient | Patient | View | Yes |
-| 410| Demographics edited by user | HCP or Patient | Patient | Edit | Yes |
+| 400 | Demographics viewed by user | HCP or Patient or Lab Tech or Emergency Responder | Patient | View | Yes |
+| 410| Demographics edited by user | HCP or Patient or Lab Tech or ER | Patient | Edit | Yes |
 
 ## 4.6 Data Format
 | Field | Format |

@@ -38,6 +38,7 @@ The administrator updates the list of NDCs in the system. The user can add new N
 | 911 | Modify prescription | HCP | Patient | Edit | Yes |
 | 912 | Delete prescription | HCP | Patient | Delete | Yes |
 | 913 | View prescriptions | Patient | HCP | View | Yes |
+| 914 | Patient Views Prescriptions | Patient | None | View | Yes |
 
 ## 9.6 Data Format
 
