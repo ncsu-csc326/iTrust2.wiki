@@ -11,9 +11,11 @@ The admin selects the option to create a user [S1] or delete a user [S2].  A suc
   * [S1]: An Admin enters a user name, a password, confirm password, the role, and if the user is enabled (or active) in the system.  The Admin presses the button to add the user [E1][E2]. The user name serves as the User's Medical ID (MID). The possible roles are:
      * Patient
      * Health Care Provider (HCP)
+	 * Optometrist HCP
+	 * Ophthalmologist HCP
      * Admin
-     * **Emergency Responder (ER)**
-     * **Lab Tech**
+     * Emergency Responder (ER)
+     * Lab Tech
 
   * [S2]: An Admin selects a user from the list of possible users, confirms the delete, and presses the button to delete the user.
 

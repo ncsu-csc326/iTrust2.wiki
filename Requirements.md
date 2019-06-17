@@ -1,6 +1,6 @@
 # iTrust2 Requirements
-Version 3
-August 2018
+Version 4
+January 2019
 
 ## Introduction
 This project involves the development of an application through which health care providers can obtain and share essential patient information and can view aggregate patient data. Currently, access to a patient's history regarding previous medical problems, previous surgery, medications, allergies and other factors are often difficult or obtainable only from a patient's recollection. Now, as more hospitals and doctor's offices are automated, this information is available electronically. However, it is not accessible by other doctors and is often only viewed through some proprietary software so it can not be shared.
@@ -10,10 +10,10 @@ The final product is a site where health care workers can access important patie
 ## Glossary
 There are currently three roles in the iTrust2 Medical Records system.  The role of a user determines their viewing and editing capabilities.
 
-  * Health Care Personnel (HCP): A health care professional who works with medical records.  There are several types of HCPs: _note that these sub-types of HCP are not currently implemented in the system, but a more complete one would have them_
-     * Licensed Health Care Professional (LHCP): A licensed health care professional that is allowed by a particular patient to view all approved medical records. In general, a patient does not know this non-designated health care professional, such as an emergency room doctor, and the set of approved records may be smaller than that granted to a designated licensed healthcare professional.
-     * Designated Licensed Health Care Professional (DLHCP): A licensed health care professional that is allowed by a particular patient to view all approved medical records. Any LHCP can be a DLHCP to some patients (with whom he/she has an established relationship) and an LHCP to others (whom he/she has never/rarely seen before).
-     * Unlicensed Authorized Personnel (UAP): A health care worker such as a medical secretary, case manager, care coordinator, or other authorized clerical-type personnel. An unlicensed personnel can enter and edit demographic information, diagnosis, office visit notes and other medical information, and can view records.
+  * Health Care Personnel (HCP): A health care professional who works with medical records.  There are several types of HCPs: 
+     * General Healthcare Provider: A HCP who has no specialty and access only to general HCP functionality.
+     * Optometrist Healthcare Provider: A HCP who has optometry training and who can carry out optometry appointments in addition to all basic HCP functionality.
+	 * Ophthalmologist Healthcare Provider: A HCP who has advanced optometry training and out optometry appointments and optometry surgery appointments in addition to all basic HCP functionality.
   * Emergency Responder (ER): An emergency responder who works with health records in times of emergency. They are allowed access to a patient's relevant health information if that patient requires immediate treatment.
   * Lab Tech: A laboratory technician who performs and reports on Lab Procedures.
   * Patient: Upon their first visit to a practice using the iTrust2 medical records system a patient is assigned a medical identification (MID) name and password. Then, this person's electronic records are accessible via the iTrust2 Medical Records system.

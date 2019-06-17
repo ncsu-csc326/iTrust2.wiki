@@ -20,3 +20,8 @@
      * [UC16 Personal Representatives](uc16)
      * [UC17 Lab Procedures](uc17)
      * [UC18 Vaccinations](uc18)
+     * [UC19 Food Diary](uc19)
+     * [UC20 Ophthalmology Appointment Requests](uc20)
+     * [UC21 Optometry Appointments](uc21)
+     * [UC22 Ophthalmology Surgeries](uc22)
+     * [UC23 Exercise Diary](uc23)
